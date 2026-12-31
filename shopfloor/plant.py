@@ -51,7 +51,8 @@ def random_incident(rng: random.Random) -> Incident:
     )
 
 
-def simulate(seed: int, incident: Incident | None = None) -> Log:
+def simulate(seed: int, incident: Incident | None = None, spread: float = 0.15) -> Log:
+    """spread: how unstable operation times are, sigma of the lognormal distribution."""
     rng, env, log = random.Random(seed), simpy.Environment(initial_time=-WARMUP), Log()
     agvs = simpy.PriorityResource(env, AGVS)
     stocks = {s: simpy.Container(env, STOCK, init=STOCK) for s in STATIONS}
@@ -113,7 +114,7 @@ def simulate(seed: int, incident: Incident | None = None) -> Log:
                 ordered.add(name)
                 env.process(deliver(name))
 
-            cycle = CYCLE * rng.lognormvariate(0, 0.15) * (incident.size if hit("slowdown", name) else 1)
+            cycle = CYCLE * rng.lognormvariate(-(spread**2) / 2, spread) * (incident.size if hit("slowdown", name) else 1)
             yield from during("busy", env.timeout(cycle))
             ok = rng.random() > (incident.size if hit("defects", name) else 0.02)
             log.parts.append((name, env.now, cycle, ok))
