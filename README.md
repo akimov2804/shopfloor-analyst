@@ -69,10 +69,10 @@ The baseline never sees the shifts it is scored on.
 
 ## Background
 
-I worked on aggregation and simulation of production systems at STANKIN. The papers behind this project:
+I worked on aggregation and simulation of production systems at STANKIN. The papers behind this project, both co-authored:
 
-- A. Akimov, S. Grigoriev. *Data aggregation method for performance analysis of production and logistics systems of machine-building enterprises*. Avtomatizatsiya v promyshlennosti, 2025, no. 5, pp. 15-18 (in Russian).
-- V. Dolgov, N. Dolgov, A. Akimov, O. Proshkina. *Calculating the assembly cycle with unstable operation times in multi-product manufacturing using simulation and statistics*. Vestnik MSTU STANKIN, 2023, no. 1, pp. 34-41 (in Russian).
+- *Data aggregation method for performance analysis of production and logistics systems of machine-building enterprises*. Avtomatizatsiya v promyshlennosti, 2025, no. 5, pp. 15-18 (in Russian).
+- *Calculating the assembly cycle with unstable operation times in multi-product manufacturing using simulation and statistics*. Vestnik MSTU STANKIN, 2023, no. 1, pp. 34-41 (in Russian).
 
 The code here was written from scratch, it does not implement the method from the papers and uses no data from them.
 
