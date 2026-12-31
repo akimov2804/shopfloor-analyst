@@ -1,0 +1,191 @@
+[
+ {
+  "window": 5,
+  "accuracy": 0.5933333333333334,
+  "chars": 38146,
+  "by_cause": {
+   "breakdown": 0.0,
+   "defects": 0.0,
+   "material": 1.0,
+   "none": 0.885,
+   "slowdown": 0.7371134020618557,
+   "transport": 0.9947368421052631
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": 10,
+  "accuracy": 0.6383333333333333,
+  "chars": 19452,
+  "by_cause": {
+   "breakdown": 0.0,
+   "defects": 0.05726872246696035,
+   "material": 1.0,
+   "none": 0.94,
+   "slowdown": 0.8969072164948454,
+   "transport": 0.9894736842105263
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": 15,
+  "accuracy": 0.77,
+  "chars": 13194,
+  "by_cause": {
+   "breakdown": 0.6666666666666666,
+   "defects": 0.21145374449339208,
+   "material": 0.9950738916256158,
+   "none": 0.86,
+   "slowdown": 0.9742268041237113,
+   "transport": 0.9947368421052631
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": 30,
+  "accuracy": 0.8508333333333333,
+  "chars": 6973,
+  "by_cause": {
+   "breakdown": 0.7365591397849462,
+   "defects": 0.5330396475770925,
+   "material": 0.9901477832512315,
+   "none": 0.895,
+   "slowdown": 1.0,
+   "transport": 0.9947368421052631
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": 60,
+  "accuracy": 0.8558333333333333,
+  "chars": 3535,
+  "by_cause": {
+   "breakdown": 0.7365591397849462,
+   "defects": 0.5859030837004405,
+   "material": 0.9852216748768473,
+   "none": 0.885,
+   "slowdown": 0.9948453608247423,
+   "transport": 0.9842105263157894
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": 120,
+  "accuracy": 0.8316666666666667,
+  "chars": 1806,
+  "by_cause": {
+   "breakdown": 0.6666666666666666,
+   "defects": 0.5814977973568282,
+   "material": 0.9655172413793104,
+   "none": 0.89,
+   "slowdown": 0.9587628865979382,
+   "transport": 0.9578947368421052
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": 240,
+  "accuracy": 0.8025,
+  "chars": 956,
+  "by_cause": {
+   "breakdown": 0.5860215053763441,
+   "defects": 0.5330396475770925,
+   "material": 0.9556650246305419,
+   "none": 0.915,
+   "slowdown": 0.8969072164948454,
+   "transport": 0.9578947368421052
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": 480,
+  "accuracy": 0.7708333333333334,
+  "chars": 517,
+  "by_cause": {
+   "breakdown": 0.5,
+   "defects": 0.4845814977973568,
+   "material": 0.9605911330049262,
+   "none": 0.91,
+   "slowdown": 0.8144329896907216,
+   "transport": 0.9842105263157894
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ },
+ {
+  "window": "all",
+  "accuracy": 0.8225,
+  "chars": 84579,
+  "by_cause": {
+   "breakdown": 0.7473118279569892,
+   "defects": 0.6651982378854625,
+   "material": 0.9950738916256158,
+   "none": 0.565,
+   "slowdown": 1.0,
+   "transport": 0.9894736842105263
+  },
+  "cases": {
+   "none": 200,
+   "slowdown": 194,
+   "defects": 227,
+   "material": 203,
+   "breakdown": 186,
+   "transport": 190
+  }
+ }
+]
